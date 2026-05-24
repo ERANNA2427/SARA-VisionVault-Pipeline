@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local secrets and tokens
+.env
+token.json
+client_secret.json
+
+# Generated pipeline artifacts
+processed_videos/*
+metadata_logs/*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+client_secrets.json
+client_secrets.json.json
+.env
